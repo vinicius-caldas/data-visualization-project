@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+*.env
+
+# VS Code
+.vscode/
+
+# Output Files
+*.gif
+*.png
+*.jpg
